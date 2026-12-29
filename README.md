@@ -1,6 +1,6 @@
 # 🤖 Agentic AI - Data Agent
 
-A sophisticated multi-agent system for intelligent data processing and analysis using LangGraph. I personally created this project to showcase what I have built using modern Agentic AI technologies and to document what I learned along the way—specifically implementing a complete agentic architecture with specialized sub-agents for **MySQL** operations and **ETL workflows** powered by the **Google Gemini API**.
+A sophisticated multi-agent system for intelligent data processing and analysis using LangGraph. I worked on this project to practise modern Agentic AI technologies and to document what I learned along the way—specifically implementing a complete agentic architecture with specialized sub-agents for **MySQL** operations and **ETL workflows** powered by the **Google Gemini API**.
 
 ## 📋 Table of Contents
 
@@ -22,6 +22,7 @@ A sophisticated multi-agent system for intelligent data processing and analysis 
 - [Performance Considerations](#performance-considerations)
 - [Contributing](#contributing)
 - [License](#license)
+- [Credits & Acknowledgements](#-credits--acknowledgements)
 - [Author & Support](#author--support)
 - [Learning Resources](#learning-resources)
 
@@ -29,7 +30,7 @@ A sophisticated multi-agent system for intelligent data processing and analysis 
 
 ## 🎯 Overview
 
-**Agentic AI Data Agent** is an intelligent system I built that processes natural language queries and routes them to specialized agents for execution. The main agent acts as an intelligent router that understands user intent and delegates tasks to either the **SQL Analyst Agent** (for MySQL database queries) or the **ETL Analyst Agent** (for data extraction and transformation operations).
+**Agentic AI Data Agent** is an intelligent system that processes natural language queries and routes them to specialized agents for execution. The main agent acts as an intelligent router that understands user intent and delegates tasks to either the **SQL Analyst Agent** (for MySQL database queries) or the **ETL Analyst Agent** (for data extraction and transformation operations).
 
 This project showcases modern AI engineering practices including:
 - Multi-agent orchestration with **LangGraph**
@@ -110,7 +111,7 @@ The system follows a hierarchical agent architecture:
 
 ## 💡 What I Built & Learned
 
-Through building this project from scratch, I gained hands-on experience with:
+Through building this project, I gained hands-on experience with:
 - **Multi-Agent Orchestration**: Designing stateful workflows, conditional edges, and tool-calling loops using **LangGraph**.
 - **MySQL Integration**: Migrating and adapting database utilities to use `mysql-connector-python`, handling `caching_sha2_password` authentication with `cryptography`, managing foreign key checks during bulk CSV loads, and inspecting MySQL schemas dynamically.
 - **Google Gemini API**: Using `langchain-google-genai` exclusively for routing, structured Pydantic outputs, tool binding, and handling Gemini's content block responses and rate limits.
@@ -130,28 +131,20 @@ Through building this project from scratch, I gained hands-on experience with:
 
 ## 🚀 Installation & How to Run
 
-### 1. Clone and Setup Project
+### 1. Clone the Project
 
 ```bash
-cd Data_Agent
-python -m venv .venv
-
-# Activate virtual environment
-# On Windows:
-.\.venv\Scripts\Activate.ps1
-# On macOS/Linux:
-source .venv/bin/activate
+git clone https://github.com/aayushkumar171/Data_Agent_Project.git
+cd Data_Agent_Project
 ```
 
 ### 2. Install Dependencies
 
 ```bash
-uv pip install -r requirements.txt
-# or with uv
-uv add langchain langgraph langchain-google-genai mysql-connector-python cryptography pandas pydantic python-dotenv requests
+uv sync
 ```
 
-This installs:
+This creates the virtual environment and installs the dependencies listed in `pyproject.toml`, including:
 - **langchain**: Core LLM framework
 - **langgraph**: Multi-agent orchestration
 - **langchain-google-genai**: Google Gemini API integration
@@ -607,6 +600,17 @@ Contributions are welcome! Please ensure:
 ## 📄 License
 
 This project is part of my personal AI engineering portfolio and learning journey.
+
+---
+
+## 🙏 Credits & Acknowledgements
+
+This project was learned from and inspired by **Ansh Lmaba https://www.youtube.com/@AnshLambaJSR (PROFILE_LINK)** through their youtube https://youtu.be/7yOmi4IX-Rs?si=ECXfPgjaIOK7KIEF.
+
+**My contributions and changes:**
+
+- [Change 1 you actually made]
+- [Change 2 you actually made]
 
 ---
 
